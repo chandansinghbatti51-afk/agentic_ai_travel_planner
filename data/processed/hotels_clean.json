@@ -1,0 +1,500 @@
+[
+    {
+        "hotel_id": "HOT0001",
+        "name": "Grand Palace Hotel",
+        "city": "Delhi",
+        "stars": 4,
+        "price_per_night": 3897.0,
+        "amenities": [
+            "pool",
+            "wifi"
+        ]
+    },
+    {
+        "hotel_id": "HOT0002",
+        "name": "Comfort Suites",
+        "city": "Delhi",
+        "stars": 5,
+        "price_per_night": 3650.0,
+        "amenities": [
+            "breakfast",
+            "gym",
+            "parking",
+            "wifi"
+        ]
+    },
+    {
+        "hotel_id": "HOT0003",
+        "name": "Green Leaf Resort",
+        "city": "Delhi",
+        "stars": 4,
+        "price_per_night": 6123.0,
+        "amenities": [
+            "parking",
+            "pool"
+        ]
+    },
+    {
+        "hotel_id": "HOT0004",
+        "name": "Sunrise Hotel",
+        "city": "Delhi",
+        "stars": 2,
+        "price_per_night": 4783.0,
+        "amenities": [
+            "breakfast",
+            "parking",
+            "spa",
+            "wifi"
+        ]
+    },
+    {
+        "hotel_id": "HOT0005",
+        "name": "Blue Lagoon Resort",
+        "city": "Delhi",
+        "stars": 2,
+        "price_per_night": 2743.0,
+        "amenities": [
+            "breakfast",
+            "gym"
+        ]
+    },
+    {
+        "hotel_id": "HOT0006",
+        "name": "Green Leaf Resort",
+        "city": "Mumbai",
+        "stars": 2,
+        "price_per_night": 1471.0,
+        "amenities": [
+            "gym",
+            "parking",
+            "pool"
+        ]
+    },
+    {
+        "hotel_id": "HOT0007",
+        "name": "Budget Stay Inn",
+        "city": "Mumbai",
+        "stars": 2,
+        "price_per_night": 2316.0,
+        "amenities": [
+            "breakfast",
+            "gym",
+            "pool",
+            "spa",
+            "wifi"
+        ]
+    },
+    {
+        "hotel_id": "HOT0008",
+        "name": "Royal Heritage",
+        "city": "Mumbai",
+        "stars": 2,
+        "price_per_night": 2104.0,
+        "amenities": [
+            "breakfast",
+            "gym",
+            "pool",
+            "wifi"
+        ]
+    },
+    {
+        "hotel_id": "HOT0009",
+        "name": "Comfort Suites",
+        "city": "Mumbai",
+        "stars": 5,
+        "price_per_night": 5787.0,
+        "amenities": [
+            "breakfast",
+            "gym",
+            "spa",
+            "wifi"
+        ]
+    },
+    {
+        "hotel_id": "HOT0010",
+        "name": "Budget Stay Inn",
+        "city": "Mumbai",
+        "stars": 5,
+        "price_per_night": 5536.0,
+        "amenities": [
+            "breakfast",
+            "gym",
+            "spa",
+            "wifi"
+        ]
+    },
+    {
+        "hotel_id": "HOT0011",
+        "name": "Comfort Suites",
+        "city": "Goa",
+        "stars": 5,
+        "price_per_night": 2828.0,
+        "amenities": [
+            "gym",
+            "pool",
+            "spa",
+            "wifi"
+        ]
+    },
+    {
+        "hotel_id": "HOT0012",
+        "name": "Green Leaf Resort",
+        "city": "Goa",
+        "stars": 3,
+        "price_per_night": 2357.0,
+        "amenities": [
+            "breakfast",
+            "gym",
+            "pool",
+            "spa"
+        ]
+    },
+    {
+        "hotel_id": "HOT0013",
+        "name": "Green Leaf Resort",
+        "city": "Goa",
+        "stars": 2,
+        "price_per_night": 6259.0,
+        "amenities": [
+            "breakfast",
+            "parking",
+            "pool",
+            "spa"
+        ]
+    },
+    {
+        "hotel_id": "HOT0014",
+        "name": "Royal Heritage",
+        "city": "Goa",
+        "stars": 5,
+        "price_per_night": 1232.0,
+        "amenities": [
+            "breakfast",
+            "parking",
+            "pool",
+            "wifi"
+        ]
+    },
+    {
+        "hotel_id": "HOT0015",
+        "name": "Budget Stay Inn",
+        "city": "Goa",
+        "stars": 4,
+        "price_per_night": 2248.0,
+        "amenities": [
+            "gym",
+            "pool",
+            "spa",
+            "wifi"
+        ]
+    },
+    {
+        "hotel_id": "HOT0016",
+        "name": "Royal Heritage",
+        "city": "Bangalore",
+        "stars": 3,
+        "price_per_night": 4242.0,
+        "amenities": [
+            "gym",
+            "parking",
+            "wifi"
+        ]
+    },
+    {
+        "hotel_id": "HOT0017",
+        "name": "Royal Heritage",
+        "city": "Bangalore",
+        "stars": 4,
+        "price_per_night": 5633.0,
+        "amenities": [
+            "breakfast",
+            "wifi"
+        ]
+    },
+    {
+        "hotel_id": "HOT0018",
+        "name": "Green Leaf Resort",
+        "city": "Bangalore",
+        "stars": 5,
+        "price_per_night": 5018.0,
+        "amenities": [
+            "breakfast",
+            "gym"
+        ]
+    },
+    {
+        "hotel_id": "HOT0019",
+        "name": "Grand Palace Hotel",
+        "city": "Bangalore",
+        "stars": 4,
+        "price_per_night": 6430.0,
+        "amenities": [
+            "gym",
+            "parking",
+            "pool",
+            "spa",
+            "wifi"
+        ]
+    },
+    {
+        "hotel_id": "HOT0020",
+        "name": "Budget Stay Inn",
+        "city": "Bangalore",
+        "stars": 2,
+        "price_per_night": 3043.0,
+        "amenities": [
+            "gym",
+            "parking",
+            "pool",
+            "spa",
+            "wifi"
+        ]
+    },
+    {
+        "hotel_id": "HOT0021",
+        "name": "Sea View Resort",
+        "city": "Chennai",
+        "stars": 5,
+        "price_per_night": 6372.0,
+        "amenities": [
+            "breakfast",
+            "parking",
+            "spa"
+        ]
+    },
+    {
+        "hotel_id": "HOT0022",
+        "name": "Grand Palace Hotel",
+        "city": "Chennai",
+        "stars": 4,
+        "price_per_night": 1733.0,
+        "amenities": [
+            "breakfast",
+            "parking",
+            "spa",
+            "wifi"
+        ]
+    },
+    {
+        "hotel_id": "HOT0023",
+        "name": "Royal Heritage",
+        "city": "Chennai",
+        "stars": 5,
+        "price_per_night": 6303.0,
+        "amenities": [
+            "gym",
+            "pool",
+            "wifi"
+        ]
+    },
+    {
+        "hotel_id": "HOT0024",
+        "name": "Budget Stay Inn",
+        "city": "Chennai",
+        "stars": 3,
+        "price_per_night": 5112.0,
+        "amenities": [
+            "gym",
+            "pool",
+            "spa",
+            "wifi"
+        ]
+    },
+    {
+        "hotel_id": "HOT0025",
+        "name": "Budget Stay Inn",
+        "city": "Chennai",
+        "stars": 4,
+        "price_per_night": 1312.0,
+        "amenities": [
+            "breakfast",
+            "pool",
+            "spa"
+        ]
+    },
+    {
+        "hotel_id": "HOT0026",
+        "name": "City Center Hotel",
+        "city": "Hyderabad",
+        "stars": 5,
+        "price_per_night": 4332.0,
+        "amenities": [
+            "pool",
+            "spa",
+            "wifi"
+        ]
+    },
+    {
+        "hotel_id": "HOT0027",
+        "name": "Sea View Resort",
+        "city": "Hyderabad",
+        "stars": 2,
+        "price_per_night": 6370.0,
+        "amenities": [
+            "breakfast",
+            "gym",
+            "pool",
+            "spa",
+            "wifi"
+        ]
+    },
+    {
+        "hotel_id": "HOT0028",
+        "name": "Royal Heritage",
+        "city": "Hyderabad",
+        "stars": 2,
+        "price_per_night": 4802.0,
+        "amenities": [
+            "gym",
+            "parking",
+            "pool"
+        ]
+    },
+    {
+        "hotel_id": "HOT0029",
+        "name": "Blue Lagoon Resort",
+        "city": "Hyderabad",
+        "stars": 5,
+        "price_per_night": 5247.0,
+        "amenities": [
+            "gym",
+            "pool",
+            "spa",
+            "wifi"
+        ]
+    },
+    {
+        "hotel_id": "HOT0030",
+        "name": "City Center Hotel",
+        "city": "Hyderabad",
+        "stars": 3,
+        "price_per_night": 2972.0,
+        "amenities": [
+            "gym",
+            "pool",
+            "wifi"
+        ]
+    },
+    {
+        "hotel_id": "HOT0031",
+        "name": "Green Leaf Resort",
+        "city": "Kolkata",
+        "stars": 2,
+        "price_per_night": 3720.0,
+        "amenities": [
+            "gym",
+            "pool",
+            "wifi"
+        ]
+    },
+    {
+        "hotel_id": "HOT0032",
+        "name": "Budget Stay Inn",
+        "city": "Kolkata",
+        "stars": 2,
+        "price_per_night": 6481.0,
+        "amenities": [
+            "gym",
+            "parking"
+        ]
+    },
+    {
+        "hotel_id": "HOT0033",
+        "name": "Grand Palace Hotel",
+        "city": "Kolkata",
+        "stars": 3,
+        "price_per_night": 2554.0,
+        "amenities": [
+            "breakfast",
+            "parking",
+            "pool",
+            "spa",
+            "wifi"
+        ]
+    },
+    {
+        "hotel_id": "HOT0034",
+        "name": "Grand Palace Hotel",
+        "city": "Kolkata",
+        "stars": 3,
+        "price_per_night": 3887.0,
+        "amenities": [
+            "parking",
+            "pool",
+            "spa",
+            "wifi"
+        ]
+    },
+    {
+        "hotel_id": "HOT0035",
+        "name": "Grand Palace Hotel",
+        "city": "Kolkata",
+        "stars": 2,
+        "price_per_night": 5932.0,
+        "amenities": [
+            "gym",
+            "spa"
+        ]
+    },
+    {
+        "hotel_id": "HOT0036",
+        "name": "Sunrise Hotel",
+        "city": "Jaipur",
+        "stars": 2,
+        "price_per_night": 5709.0,
+        "amenities": [
+            "breakfast",
+            "parking",
+            "pool",
+            "spa"
+        ]
+    },
+    {
+        "hotel_id": "HOT0037",
+        "name": "Grand Palace Hotel",
+        "city": "Jaipur",
+        "stars": 4,
+        "price_per_night": 4333.0,
+        "amenities": [
+            "gym",
+            "pool"
+        ]
+    },
+    {
+        "hotel_id": "HOT0038",
+        "name": "City Center Hotel",
+        "city": "Jaipur",
+        "stars": 2,
+        "price_per_night": 3355.0,
+        "amenities": [
+            "pool",
+            "spa"
+        ]
+    },
+    {
+        "hotel_id": "HOT0039",
+        "name": "Grand Palace Hotel",
+        "city": "Jaipur",
+        "stars": 4,
+        "price_per_night": 3293.0,
+        "amenities": [
+            "breakfast",
+            "gym",
+            "pool",
+            "spa",
+            "wifi"
+        ]
+    },
+    {
+        "hotel_id": "HOT0040",
+        "name": "Sea View Resort",
+        "city": "Jaipur",
+        "stars": 5,
+        "price_per_night": 3673.0,
+        "amenities": [
+            "breakfast",
+            "parking",
+            "pool"
+        ]
+    }
+]
